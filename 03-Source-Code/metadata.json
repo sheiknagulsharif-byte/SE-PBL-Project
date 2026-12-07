@@ -1,6 +1,0 @@
-{
-  "name": "Learning Resource Recommendation System",
-  "description": "Multi-portal Learning Resource Recommendation System with Hybrid Content-Based and Collaborative Filtering, RBAC, progress tracking, and moderation.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
